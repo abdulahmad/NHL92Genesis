@@ -92,10 +92,10 @@ And thank you to the [original developers of the game](https://www.mobygames.com
 
 This project is the result of my work and the work of the people credited above. If you build anything from it, including mods, ROM or EXE hacks, ports, released forks, tools, or any other derivative work, you must credit us:
 
-- Put the credit in your repo's README, near the top and not buried in a footer, and in the notes of every release you publish, including any text file shipped inside a release archive.
+- Put the credit in your repo's README and in the notes of every release you publish, including any text file shipped inside a release archive.
 - Name me and link to this repository.
-- Name everyone credited here: McMarkis (Mhopkinsinc).
+- If you use the project as a whole, also name everyone credited here: McMarkis (Mhopkinsinc).
 - If you only use part of this repo (docs, a tool, labels, a file format description), the credit still applies.
-- If you are unsure, over-credit.
+- If you only use one specific feature and you know for sure who built it, you can name just the people who built that feature instead of everyone. If you are not sure who built it, name everyone.
 
 Credit is the condition for using this work. Please do not release a derivative without it.
